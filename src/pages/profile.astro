@@ -1,0 +1,1670 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const phone  = "+916377603244";
+const phone2 = "+917300117160";
+const wa     = "916377603244";
+const email  = "miltonbiswasdev@gmail.com";
+const emailCard = "miltonbiswasx@gmail.com";
+const insta  = "miltonbiswasx";
+const siteUrl= "https://miltonbiswas.vercel.app/";
+const address = "Deora Vas, Rana Chowk, Reodar (RJ.)";
+
+const projects = [
+  { num:"01", name:"India Dream Vacations",    tech:"WordPress",        desc:"Full WordPress site — custom themes, plugins, booking system, payment gateways, SEO & analytics.", link:"#", year:"2024" },
+  { num:"02", name:"Resume Builder",           tech:"HTML/CSS/JS",      desc:"Web-based tool for building professional resumes with real-time preview.", link:"#", year:"2024" },
+  { num:"03", name:"Spotify Clone",            tech:"JavaScript / UI",  desc:"Replicates core Spotify — play, queue, shuffle with pixel-perfect interface.", link:"#", year:"2023" },
+  { num:"04", name:"CorrCunn",                 tech:"HTML/CSS/JS + API","desc":"Currency conversion app with live exchange rate API integration.", link:"#", year:"2023" },
+  { num:"05", name:"Glass Login Page",         tech:"HTML/CSS/JS",      desc:"Glassmorphism UI for a YouTube tutorial, built with Gemini AI assist.", link:"#", year:"2023" },
+  { num:"06", name:"Password Strength Checker",tech:"HTML/CSS/JS",      desc:"Modern secure auth UI following best-practice design principles. GPL v3.0.", link:"#", year:"2022" },
+  { num:"07", name:"Student Result System",    tech:"Python",           desc:"Basic student result database system built with Python.", link:"#", year:"2022" },
+];
+
+const skills = [
+  { name:"WordPress",    cat:"CMS",       icon:"📝", level:95 },
+  { name:"Python",       cat:"Language",  icon:"🐍", level:90 },
+  { name:"Tailwind CSS", cat:"Frontend",  icon:"🎨", level:90 },
+  { name:"SEO",          cat:"Growth",    icon:"📈", level:88 },
+  { name:"Django",       cat:"Backend",   icon:"🌐", level:85 },
+  { name:"MySQL",        cat:"Database",  icon:"🗄️", level:85 },
+  { name:"React",        cat:"Frontend",  icon:"⚛️", level:82 },
+  { name:"Power BI",     cat:"Analytics", icon:"📊", level:80 },
+  { name:"Laravel",      cat:"Backend",   icon:"⚙️", level:80 },
+  { name:"Firebase",     cat:"Database",  icon:"🔥", level:78 },
+  { name:"Vue.js",       cat:"Frontend",  icon:"💚", level:75 },
+  { name:"PostgreSQL",   cat:"Database",  icon:"🐘", level:75 },
+  { name:"MongoDB",      cat:"NoSQL",     icon:"🍃", level:72 },
+  { name:"AI / ML",      cat:"Emerging",  icon:"🤖", level:70 },
+];
+
+const experience = [
+  {
+    role:"Full Stack WordPress Developer", company:"India Dream Vacations Tours",
+    period:"Aug 2024 – Present", loc:"Abu Road, RJ", color:"var(--em)",
+    points:["Developed & launched WordPress site with custom themes and plugins","Managed all backend/frontend — performance, security, optimization","Handled SEO, social media integration & digital marketing","Oversaw booking systems and payment gateway integrations","Implemented database management, analytics tracking & automation"]
+  },
+  {
+    role:"Junior Web Developer", company:"BatchBits Technologies Pvt. Ltd.",
+    period:"2017 – 2021", loc:"Jaipur (Remote)", color:"var(--acc)",
+    points:["Developed web apps with HTML, CSS, JavaScript & PHP","Built responsive front-end & back-end solutions","Collaborated on API integrations, custom features & DB management","WordPress development — theme customization & plugin development","Performance debugging, security hardening & SEO strategies"]
+  },
+  {
+    role:"Freelance Web Developer", company:"Self-Employed",
+    period:"2017 – 2021", loc:"Remote", color:"var(--org)",
+    points:["Designed & delivered custom websites for clients end-to-end","Built expertise in Laravel, Django & CodeIgniter frameworks","Worked with MySQL, MongoDB & SQLite with DB optimization","Full project ownership from brief through deployment"]
+  },
+];
+
+const education = [
+  { deg:"M.Pharm — Pharmaceutics",       school:"Madhav University, Pindwara", period:"2024–Present", note:"Advanced research in drug formulation, delivery systems & pharma technology. Mentoring B.Pharm & D.Pharm students. Managing department IT infrastructure." },
+  { deg:"B.Pharm (Bachelor of Pharmacy)",school:"Madhav University, Pindwara", period:"2020–2024",   note:"Specialization: Medicinal Chemistry & Pharmacology. Academic Excellence Award. Chess, Badminton & Football achievements." },
+  { deg:"HSE — Biology Stream",           school:"Adarsh Govt. Sen. Sec. School, Reodar", period:"2019–2020", note:"Biology, Chemistry, Physics — strong lab & science fair participation." },
+];
+
+const certs = [
+  { name:"SQL Certificate",                 issuer:"HackerRank",               date:"Mar 2025" },
+  { name:"JavaScript Certificate",          issuer:"HackerRank",               date:"Mar 2025" },
+  { name:"Microsoft Power BI",              issuer:"Office Masters",            date:"Nov 2024" },
+  { name:"JS Algorithms & Data Structures", issuer:"freeCodeCamp",             date:"Nov 2024" },
+  { name:"Google Analytics for Beginners",  issuer:"Google Analytics Academy", date:"Jun 2023" },
+  { name:"Responsive Web Design",           issuer:"freeCodeCamp",             date:"Apr 2022" },
+  { name:"UX/UI Design",                    issuer:"Great Learning",           date:"Apr 2022" },
+  { name:"Python Fundamentals",             issuer:"Great Learning",           date:"Apr 2022" },
+];
+
+const ticker = ["Web Developer","Licensed Pharmacist","Shri Ram Medical","Full-Stack Dev","Power BI","AI Engineer","Graphics Designer","SEO Specialist","Django · React · Laravel","Abu Road, Rajasthan","Where Care Meets Professional Integrity"];
+---
+
+<Layout title="Milton Biswas — Web Developer & Pharmacist | Shri Ram Medical">
+<style is:global>
+/* ════════════════════════════════════════
+   GOOGLE FONTS
+════════════════════════════════════════ */
+@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@400;500;700;800;900&family=Instrument+Serif:ital@0;1&display=swap');
+
+/* ════════════════════════════════════════
+   TOKENS
+════════════════════════════════════════ */
+html:has(.pp),body:has(.pp){background:#f5f1ea!important;color:#0d0d0d!important;overflow-x:hidden}
+
+.pp{
+  --bg:    #f5f1ea;
+  --bg2:   #ece8e0;
+  --bg3:   #e3ddd4;
+  --surf:  rgba(255,255,255,0.9);
+  --surf2: rgba(255,255,255,0.6);
+  --brd:   rgba(0,0,0,0.07);
+  --brd2:  rgba(0,0,0,0.13);
+  --txt:   #0d0d0d;
+  --muted: #6b6460;
+  --faint: #b0a89e;
+
+  --em:    #059669;
+  --em2:   #10b981;
+  --em-d:  rgba(5,150,105,0.09);
+  --em-g:  rgba(5,150,105,0.30);
+  --em-b:  rgba(5,150,105,0.28);
+
+  --acc:   #7c3aed;
+  --acc-d: rgba(124,58,237,0.07);
+  --acc-b: rgba(124,58,237,0.22);
+
+  --org:   #c05c2a;   /* brand orange from card */
+  --org-d: rgba(192,92,42,0.08);
+  --org-b: rgba(192,92,42,0.25);
+
+  --gold:  #c08a2a;
+
+  --shadow-sm:  0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md:  0 8px 32px rgba(0,0,0,0.10);
+  --shadow-lg:  0 24px 64px rgba(0,0,0,0.13);
+  --shadow-em:  0 12px 40px rgba(5,150,105,0.18);
+
+  --ease:   cubic-bezier(0.22,1,0.36,1);
+  --spring: cubic-bezier(0.34,1.56,0.64,1);
+  --expo:   cubic-bezier(0.16,1,0.3,1);
+
+  --pfd:'Clash Display',sans-serif;
+  --pfb:'Cabinet Grotesk',sans-serif;
+  --pfs:'Instrument Serif',serif;
+
+  display:block;background:var(--bg);color:var(--txt);
+  font-family:var(--pfb);-webkit-font-smoothing:antialiased;min-height:100vh;
+}
+.pp*,.pp*::before,.pp*::after{box-sizing:border-box;margin:0;padding:0}
+.pp ::selection{background:var(--em);color:#fff}
+.pp ::-webkit-scrollbar{width:4px}
+.pp ::-webkit-scrollbar-thumb{background:var(--em);border-radius:4px}
+
+/* ── Noise ── */
+.pp::before{
+  content:'';position:fixed;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity:0.02;pointer-events:none;z-index:9998;
+}
+
+/* ── Cursor glow ── */
+.pp-glow{
+  position:fixed;width:480px;height:480px;border-radius:50%;
+  background:radial-gradient(circle,rgba(5,150,105,0.09) 0%,rgba(5,150,105,0.03) 45%,transparent 70%);
+  pointer-events:none;transform:translate(-50%,-50%);z-index:1;mix-blend-mode:multiply;
+}
+
+/* ── Page transition ── */
+.pp-pt{position:fixed;inset:0;background:var(--em);z-index:99999;transform:scaleY(0);transform-origin:bottom;pointer-events:none}
+.pp-pt.entering{animation:ppIn 0.5s var(--expo) forwards}
+.pp-pt.leaving {animation:ppOut 0.5s var(--expo) 0.1s forwards}
+@keyframes ppIn  {from{transform:scaleY(0);transform-origin:bottom}to{transform:scaleY(1);transform-origin:bottom}}
+@keyframes ppOut {from{transform:scaleY(1);transform-origin:top}to{transform:scaleY(0);transform-origin:top}}
+
+/* ════════════════════════════════════════
+   STICKY CTA BAR
+════════════════════════════════════════ */
+.sticky-cta{
+  position:fixed;bottom:24px;right:24px;
+  display:flex;flex-direction:column;gap:12px;
+  z-index:500;
+}
+.sticky-btn{
+  width:52px;height:52px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;cursor:pointer;border:none;
+  box-shadow:0 8px 24px rgba(0,0,0,0.15);
+  transition:transform 0.3s var(--spring),box-shadow 0.3s;
+  text-decoration:none;position:relative;
+}
+.sticky-btn:hover{transform:scale(1.12) translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,0.22)}
+.sticky-btn-wa{background:#25d366;color:#fff}
+.sticky-btn-wa:hover{box-shadow:0 12px 32px rgba(37,211,102,0.45)}
+.sticky-btn-ph{background:var(--em);color:#fff}
+.sticky-btn-ph:hover{box-shadow:0 12px 32px var(--em-g)}
+.sticky-btn-tp{background:var(--txt);color:var(--bg)}
+.sticky-btn-tp:hover{box-shadow:0 12px 32px rgba(0,0,0,0.35)}
+
+/* Tooltip */
+.sticky-btn::after{
+  content:attr(data-tip);
+  position:absolute;right:60px;
+  background:var(--txt);color:var(--bg);
+  font-family:var(--pfb);font-size:11px;font-weight:700;letter-spacing:0.06em;
+  padding:5px 12px;border-radius:8px;white-space:nowrap;
+  opacity:0;pointer-events:none;
+  transform:translateX(8px);
+  transition:all 0.3s var(--ease);
+}
+.sticky-btn:hover::after{opacity:1;transform:translateX(0)}
+
+/* ════════════════════════════════════════
+   NAV
+════════════════════════════════════════ */
+.pp-nav{
+  position:fixed;top:16px;left:50%;transform:translateX(-50%);
+  width:calc(100% - 40px);max-width:1200px;height:64px;padding:0 20px;
+  display:flex;align-items:center;justify-content:space-between;
+  z-index:100;
+  background:rgba(245,241,234,0.88);
+  backdrop-filter:blur(24px) saturate(180%);
+  border:1px solid var(--brd);border-radius:999px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.07);
+  transition:all 0.4s var(--ease);
+}
+.pp-nav.shrunk{top:10px;height:54px;box-shadow:0 8px 32px rgba(0,0,0,0.10)}
+.pp-nav__logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.pp-nav__icon{
+  width:34px;height:34px;background:var(--org);border-radius:9px;
+  display:flex;align-items:center;justify-content:center;font-size:16px;
+  box-shadow:0 4px 12px var(--org-b);flex-shrink:0;
+}
+.pp-nav__name{font-family:var(--pfd);font-size:13px;font-weight:700;color:var(--txt);letter-spacing:-0.02em}
+.pp-nav__sub{font-size:9px;font-weight:700;color:var(--org);letter-spacing:0.14em;text-transform:uppercase}
+.pp-nav__links{display:flex;gap:2px;list-style:none}
+.pp-nav__links a{
+  font-family:var(--pfb);font-size:12px;font-weight:600;color:var(--muted);
+  padding:7px 14px;border-radius:999px;text-decoration:none;
+  transition:color 0.3s,background 0.3s;
+}
+.pp-nav__links a:hover{color:var(--em);background:var(--em-d)}
+.pp-nav__back{
+  font-family:var(--pfb);font-size:12px;font-weight:700;color:var(--org);
+  border:1px solid var(--org-b);padding:8px 18px;border-radius:999px;
+  text-decoration:none;transition:all 0.3s;
+}
+.pp-nav__back:hover{background:var(--org);color:#fff;box-shadow:0 4px 16px var(--org-b)}
+.pp-nav__mob{
+  width:38px;height:38px;border-radius:50%;background:var(--bg2);border:1px solid var(--brd);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--txt);
+  transition:all 0.3s;
+}
+.pp-nav__mob:hover{background:var(--org);color:#fff}
+
+/* ════════════════════════════════════════
+   DRAWER
+════════════════════════════════════════ */
+.pp-drawer{position:fixed;inset:0;z-index:9999;pointer-events:none;visibility:hidden}
+.pp-drawer.open{pointer-events:auto;visibility:visible}
+.pp-dov{
+  position:absolute;inset:0;background:rgba(0,0,0,0.38);backdrop-filter:blur(8px);
+  opacity:0;transition:opacity 0.4s var(--ease);
+}
+.pp-drawer.open .pp-dov{opacity:1}
+.pp-dpanel{
+  position:absolute;right:0;top:0;bottom:0;width:min(340px,90vw);
+  background:var(--bg);border-left:1px solid var(--brd);padding:24px 20px;
+  transform:translateX(100%);transition:transform 0.5s var(--expo);
+  display:flex;flex-direction:column;overflow-y:auto;
+}
+.pp-drawer.open .pp-dpanel{transform:translateX(0)}
+.pp-dlink{
+  display:flex;align-items:center;justify-content:space-between;
+  font-family:var(--pfd);font-size:24px;font-weight:700;color:var(--muted);
+  padding:13px 0;border-bottom:1px solid var(--brd);text-decoration:none;
+  opacity:0;transform:translateX(16px);
+  transition:color 0.3s,padding-left 0.3s var(--ease);
+}
+.pp-dlink:hover{color:var(--em);padding-left:8px}
+.pp-drawer.open .pp-dlink:nth-child(1){animation:dlIn .4s var(--ease) .10s forwards}
+.pp-drawer.open .pp-dlink:nth-child(2){animation:dlIn .4s var(--ease) .16s forwards}
+.pp-drawer.open .pp-dlink:nth-child(3){animation:dlIn .4s var(--ease) .22s forwards}
+.pp-drawer.open .pp-dlink:nth-child(4){animation:dlIn .4s var(--ease) .28s forwards}
+.pp-drawer.open .pp-dlink:nth-child(5){animation:dlIn .4s var(--ease) .34s forwards}
+.pp-drawer.open .pp-dlink:nth-child(6){animation:dlIn .4s var(--ease) .40s forwards}
+@keyframes dlIn{to{opacity:1;transform:translateX(0)}}
+.pp-dclose{
+  width:38px;height:38px;border-radius:50%;background:var(--bg2);border:1px solid var(--brd);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  font-size:15px;transition:all 0.3s;
+}
+.pp-dclose:hover{background:var(--org);color:#fff}
+
+/* ════════════════════════════════════════
+   BUTTONS
+════════════════════════════════════════ */
+.ppbtn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--pfb);font-size:13px;font-weight:700;
+  border-radius:999px;padding:13px 28px;
+  text-decoration:none;cursor:pointer;border:none;
+  white-space:nowrap;transition:all 0.3s var(--ease);
+  position:relative;overflow:hidden;
+}
+.ppbtn::after{
+  content:'';position:absolute;inset:0;
+  background:rgba(255,255,255,0);transition:background 0.3s;
+}
+.ppbtn:hover::after{background:rgba(255,255,255,0.12)}
+.ppbtn-em{background:var(--em);color:#fff;box-shadow:0 4px 18px var(--em-g)}
+.ppbtn-em:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 10px 30px var(--em-g)}
+.ppbtn-org{background:var(--org);color:#fff;box-shadow:0 4px 18px var(--org-b)}
+.ppbtn-org:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 10px 30px var(--org-b)}
+.ppbtn-dark{background:var(--txt);color:var(--bg)}
+.ppbtn-dark:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.2)}
+.ppbtn-out{background:transparent;color:var(--txt);border:1.5px solid var(--brd2)}
+.ppbtn-out:hover{border-color:var(--em);color:var(--em);transform:translateY(-2px)}
+.ppbtn-lg{padding:16px 36px;font-size:15px}
+.ppbtn-sm{padding:9px 20px;font-size:12px}
+
+/* Animated underline on links */
+.pp-alink{
+  position:relative;text-decoration:none;color:var(--em);font-weight:700;
+}
+.pp-alink::after{
+  content:'';position:absolute;bottom:-2px;left:0;width:0;height:2px;
+  background:var(--em);transition:width 0.4s var(--ease);
+}
+.pp-alink:hover::after{width:100%}
+
+/* ════════════════════════════════════════
+   CHIP
+════════════════════════════════════════ */
+.pp-chip{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--em-d);border:1px solid var(--em-b);color:var(--em);
+  border-radius:999px;padding:6px 16px;
+  font-family:var(--pfb);font-size:11px;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;margin-bottom:20px;
+}
+.pp-chip::before{
+  content:'';width:5px;height:5px;border-radius:50%;background:var(--em);
+  animation:chipBlink 2s infinite;
+}
+@keyframes chipBlink{0%,100%{opacity:1}50%{opacity:0.3}}
+.pp-chip-org{background:var(--org-d);border-color:var(--org-b);color:var(--org)}
+.pp-chip-org::before{background:var(--org)}
+
+/* ════════════════════════════════════════
+   SECTION
+════════════════════════════════════════ */
+.pp-section{
+  padding:100px 52px;border-top:1px solid var(--brd);
+  position:relative;overflow:hidden;
+}
+.pp-inner{max-width:1200px;margin:0 auto}
+
+/* ════════════════════════════════════════
+   BACKGROUND LAYERS (cinematic depth)
+════════════════════════════════════════ */
+.pp-blob{
+  position:absolute;border-radius:50%;
+  filter:blur(100px);pointer-events:none;
+}
+
+/* ════════════════════════════════════════
+   SCROLL REVEAL
+════════════════════════════════════════ */
+[data-pp]{opacity:0;transition:opacity 0.9s var(--ease),transform 0.9s var(--ease)}
+[data-pp="up"]    {transform:translateY(48px)}
+[data-pp="left"]  {transform:translateX(-40px)}
+[data-pp="right"] {transform:translateX(40px)}
+[data-pp="scale"] {transform:scale(0.94)}
+[data-pp="fade"]  {transform:none}
+[data-pp].vis     {opacity:1;transform:none}
+[data-ppd="1"]{transition-delay:.06s}
+[data-ppd="2"]{transition-delay:.12s}
+[data-ppd="3"]{transition-delay:.18s}
+[data-ppd="4"]{transition-delay:.24s}
+[data-ppd="5"]{transition-delay:.30s}
+
+/* ════════════════════════════════════════
+   TICKER
+════════════════════════════════════════ */
+.pp-ticker{
+  overflow:hidden;border-top:1px solid var(--brd);border-bottom:1px solid var(--brd);
+  padding:13px 0;background:var(--bg2);
+}
+.pp-ticker__track{display:inline-flex;white-space:nowrap;animation:ppTick 28s linear infinite}
+.pp-ticker__track:hover{animation-play-state:paused}
+.pp-ticker__item{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--pfb);font-size:11px;font-weight:700;
+  letter-spacing:0.12em;text-transform:uppercase;color:var(--faint);padding:0 40px;flex-shrink:0;
+}
+.pp-ticker__dot{width:5px;height:5px;border-radius:50%;background:var(--em);flex-shrink:0}
+@keyframes ppTick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ════════════════════════════════════════
+   HERO
+════════════════════════════════════════ */
+.pp-hero{
+  min-height:100vh;padding:130px 52px 80px;
+  display:grid;grid-template-columns:1fr 480px;align-items:center;gap:60px;
+  position:relative;overflow:hidden;
+}
+.pp-hero::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--org) 50%,transparent);opacity:0.4;
+}
+
+.pp-hero__orb1{
+  position:absolute;width:550px;height:550px;border-radius:50%;
+  background:radial-gradient(circle,rgba(5,150,105,0.07),transparent 70%);
+  top:-150px;left:-100px;pointer-events:none;z-index:0;
+  animation:orbD 12s ease-in-out infinite;will-change:transform;
+}
+.pp-hero__orb2{
+  position:absolute;width:350px;height:350px;border-radius:50%;
+  background:radial-gradient(circle,rgba(192,92,42,0.06),transparent 70%);
+  bottom:0;right:350px;pointer-events:none;z-index:0;
+  animation:orbD 9s ease-in-out 5s infinite reverse;
+}
+@keyframes orbD{0%,100%{transform:translate(0,0)}50%{transform:translate(28px,18px)}}
+
+.pp-hero__content{position:relative;z-index:1}
+
+.pp-avail{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--em-d);border:1px solid var(--em-b);color:var(--em);
+  border-radius:999px;padding:7px 16px;font-size:11px;font-weight:700;
+  letter-spacing:0.08em;text-transform:uppercase;margin-bottom:20px;
+  opacity:0;animation:ppFU 0.8s var(--ease) 0.1s forwards;
+}
+.pp-avail-dot{
+  width:7px;height:7px;border-radius:50%;background:var(--em);
+  animation:dotP 2s infinite;
+}
+@keyframes dotP{0%{box-shadow:0 0 0 0 rgba(5,150,105,0.5)}70%{box-shadow:0 0 0 8px rgba(5,150,105,0)}100%{box-shadow:0 0 0 0 rgba(5,150,105,0)}}
+
+.pp-hero__brand{
+  font-family:var(--pfb);font-size:11px;font-weight:700;letter-spacing:0.2em;
+  text-transform:uppercase;color:var(--muted);
+  display:flex;align-items:center;gap:10px;margin-bottom:18px;
+  opacity:0;animation:ppFU 0.8s var(--ease) 0.2s forwards;
+}
+.pp-hero__brand::before{content:'';width:24px;height:1px;background:var(--org)}
+
+.pp-hero__name{
+  font-family:var(--pfd);font-size:clamp(56px,8vw,104px);
+  font-weight:700;line-height:0.88;letter-spacing:-0.03em;text-transform:uppercase;
+  color:var(--txt);margin-bottom:14px;
+  opacity:0;animation:ppFU 0.9s var(--ease) 0.3s forwards;
+}
+.pp-hero__name .outline{
+  -webkit-text-stroke:2px var(--org);color:transparent;display:block;
+}
+
+.pp-hero__role{
+  font-family:var(--pfs);font-style:italic;
+  font-size:clamp(16px,2vw,22px);color:var(--em);margin-bottom:18px;
+  opacity:0;animation:ppFU 0.9s var(--ease) 0.4s forwards;
+}
+
+.pp-hero__tagline{
+  font-family:var(--pfb);font-size:15px;line-height:1.8;color:var(--muted);max-width:480px;margin-bottom:40px;
+  opacity:0;animation:ppFU 0.9s var(--ease) 0.5s forwards;
+}
+
+.pp-hero__actions{
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  opacity:0;animation:ppFU 0.9s var(--ease) 0.62s forwards;
+}
+
+.pp-hero__badges{
+  display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;
+  opacity:0;animation:ppFU 0.9s var(--ease) 0.76s forwards;
+}
+.pp-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--surf);border:1px solid var(--brd);color:var(--muted);
+  border-radius:999px;padding:6px 14px;
+  font-family:var(--pfb);font-size:11px;font-weight:700;
+  transition:all 0.3s var(--ease);
+}
+.pp-badge:hover{background:var(--em-d);border-color:var(--em-b);color:var(--em);transform:translateY(-2px)}
+.pp-badge.em{background:var(--em-d);border-color:var(--em-b);color:var(--em)}
+.pp-badge.org{background:var(--org-d);border-color:var(--org-b);color:var(--org)}
+.pp-badge.acc{background:var(--acc-d);border-color:var(--acc-b);color:var(--acc)}
+
+/* ════════════════════════════════════════
+   HERO VISUAL — STACKED PHOTO CARD
+════════════════════════════════════════ */
+.pp-hero__visual{
+  position:relative;z-index:1;
+  opacity:0;animation:ppFL 1s var(--ease) 0.35s forwards;
+}
+
+.pp-photo-stack{position:relative;padding-bottom:44px}
+
+/* Decorative back layers */
+.pp-photo-layer1{
+  position:absolute;top:14px;left:18px;right:-18px;bottom:4px;
+  background:linear-gradient(135deg,var(--org),#e07840);
+  border-radius:28px;opacity:0.18;z-index:0;
+}
+.pp-photo-layer2{
+  position:absolute;top:7px;left:9px;right:-9px;bottom:2px;
+  background:var(--bg2);border:1px solid var(--brd);
+  border-radius:26px;z-index:1;
+}
+
+/* Main card */
+.pp-photo-card{
+  position:relative;z-index:2;
+  background:#fff;border:1px solid var(--brd);border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 20px 60px rgba(0,0,0,0.11),0 4px 14px rgba(0,0,0,0.05);
+  transition:transform 0.5s var(--ease),box-shadow 0.5s;
+}
+.pp-photo-card:hover{
+  transform:translateY(-8px) rotate(-0.5deg);
+  box-shadow:0 32px 80px rgba(0,0,0,0.15),0 8px 24px rgba(192,92,42,0.12);
+}
+
+.pp-photo-inner{display:grid;grid-template-columns:55% 45%}
+
+/* Left: photo */
+.pp-photo-side{position:relative;overflow:hidden;min-height:400px;background:var(--bg2)}
+.pp-photo-side img{
+  width:100%;height:100%;object-fit:cover;object-position:top center;display:block;
+  filter:contrast(1.05) saturate(1.08);
+  transition:transform 0.8s var(--ease),filter 0.5s;
+}
+.pp-photo-card:hover .pp-photo-side img{transform:scale(1.05);filter:contrast(1.08) saturate(1.12)}
+/* Subtle overlay */
+.pp-photo-side::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 60%,rgba(5,150,105,0.08));
+  pointer-events:none;
+}
+
+/* Right: info panel */
+.pp-photo-info{
+  padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;
+  background:#fff;border-left:1px solid var(--brd);
+}
+.pp-photo-name{font-family:var(--pfd);font-size:20px;font-weight:700;letter-spacing:-0.02em;color:var(--txt);margin-bottom:3px}
+.pp-photo-name span{color:var(--org)}
+.pp-photo-role{font-family:var(--pfs);font-style:italic;font-size:12px;color:var(--em);margin-bottom:18px}
+
+.pp-photo-stats{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.pp-stat-item{
+  display:flex;align-items:center;gap:10px;padding:9px 11px;
+  border-radius:11px;background:var(--bg);border:1px solid var(--brd);
+  transition:all 0.3s;
+}
+.pp-stat-item:hover{background:var(--em-d);border-color:var(--em-b);transform:translateX(4px)}
+.pp-stat-ic{
+  width:30px;height:30px;border-radius:8px;background:var(--em-d);
+  display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;
+}
+.pp-stat-n{font-family:var(--pfd);font-size:17px;font-weight:700;color:var(--em);line-height:1}
+.pp-stat-l{font-family:var(--pfb);font-size:9px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted)}
+
+.pp-photo-contacts{display:flex;flex-direction:column;gap:5px}
+.pp-photo-contacts a{
+  font-family:var(--pfb);font-size:11px;font-weight:700;color:var(--muted);
+  text-decoration:none;display:flex;align-items:center;gap:6px;
+  transition:color 0.3s,transform 0.3s;padding:2px 0;
+}
+.pp-photo-contacts a:hover{color:var(--em);transform:translateX(4px)}
+
+/* Float tags */
+.pp-float-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;position:relative;z-index:3}
+.pp-ftag{
+  display:inline-flex;align-items:center;gap:7px;
+  background:#fff;border:1px solid var(--brd);border-radius:12px;padding:8px 14px;
+  font-family:var(--pfb);font-size:11px;font-weight:700;color:var(--muted);
+  box-shadow:0 4px 12px rgba(0,0,0,0.06);
+  transition:all 0.3s;
+}
+.pp-ftag:hover{border-color:var(--em-b);color:var(--em);transform:translateY(-3px);box-shadow:0 8px 20px rgba(5,150,105,0.12)}
+.pp-ftag-dot{width:6px;height:6px;border-radius:50%}
+.pp-ftag:nth-child(1){animation:ppFloat 4s ease-in-out infinite}
+.pp-ftag:nth-child(2){animation:ppFloat 4s ease-in-out 1.3s infinite}
+.pp-ftag:nth-child(3){animation:ppFloat 4s ease-in-out 2.6s infinite}
+@keyframes ppFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* ════════════════════════════════════════
+   VISITING CARD — 3D FLIP
+════════════════════════════════════════ */
+.pp-card-section{
+  padding:100px 52px;border-top:1px solid var(--brd);
+  position:relative;overflow:hidden;background:var(--bg2);
+}
+.pp-card-bg{
+  position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 80% at 50% 50%,rgba(192,92,42,0.06),transparent);
+  pointer-events:none;
+}
+
+.pp-vc-scene{
+  width:520px;max-width:100%;
+  aspect-ratio:1.76/1;
+  perspective:1200px;
+  cursor:pointer;margin:0 auto;
+}
+.pp-vc-scene:hover .pp-vc-card{ transform:rotateY(180deg) }
+
+.pp-vc-card{
+  width:100%;height:100%;
+  position:relative;
+  transform-style:preserve-3d;
+  transition:transform 0.85s cubic-bezier(0.45,0.05,0.55,0.95);
+}
+
+/* SHARED face styles */
+.pp-vc-face{
+  position:absolute;inset:0;
+  border-radius:18px;
+  backface-visibility:hidden;
+  -webkit-backface-visibility:hidden;
+  overflow:hidden;
+  /* Laminated look */
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,0.9),
+    0 8px 40px rgba(0,0,0,0.22),
+    0 2px 8px rgba(0,0,0,0.12),
+    inset 0 1px 0 rgba(255,255,255,0.8),
+    inset 0 -1px 0 rgba(0,0,0,0.06);
+}
+
+/* FRONT face */
+.pp-vc-front{
+  background:#f9f7f5;
+  transform:rotateY(0deg);
+}
+
+/* Shiny laminate overlay on front */
+.pp-vc-front::before{
+  content:'';position:absolute;inset:0;z-index:10;pointer-events:none;
+  background:linear-gradient(
+    135deg,
+    rgba(255,255,255,0.0) 0%,
+    rgba(255,255,255,0.35) 30%,
+    rgba(255,255,255,0.0) 50%,
+    rgba(255,255,255,0.12) 70%,
+    rgba(255,255,255,0.0) 100%
+  );
+  transition:background 0.4s;
+}
+.pp-vc-scene:hover .pp-vc-front::before{
+  background:linear-gradient(
+    135deg,
+    rgba(255,255,255,0.0) 0%,
+    rgba(255,255,255,0.5) 35%,
+    rgba(255,255,255,0.0) 55%,
+    rgba(255,255,255,0.18) 75%,
+    rgba(255,255,255,0.0) 100%
+  );
+}
+
+.pp-vc-front-body{
+  position:relative;z-index:1;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  height:100%;
+  padding:28px 40px;
+}
+.pp-vc-front-logos{
+  display:flex;align-items:center;gap:20px;margin-bottom:20px;
+}
+/* Milton brand */
+.pp-mb-logo{
+  display:flex;align-items:center;gap:10px;
+}
+.pp-mb-chevron{
+  font-size:28px;color:var(--org);line-height:1;
+  font-family:sans-serif;letter-spacing:-4px;
+}
+.pp-mb-text-wrap{border-left:2px solid #222;padding-left:10px}
+.pp-mb-name{
+  font-family:'Cabinet Grotesk',sans-serif;font-size:15px;font-weight:900;
+  letter-spacing:-0.01em;line-height:1;color:#111;
+}
+.pp-mb-tag{font-size:7px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#555;margin-top:2px}
+.pp-vc-x{font-family:'Cabinet Grotesk',sans-serif;font-size:18px;font-weight:900;color:#888;padding:0 6px}
+/* Shri Ram logo text */
+.pp-sr-wrap{display:flex;flex-direction:column;align-items:flex-start}
+.pp-sr-name{
+  font-family:'Cabinet Grotesk',sans-serif;font-size:20px;font-weight:900;
+  color:var(--org);letter-spacing:-0.02em;line-height:1;
+}
+.pp-sr-sub{font-size:8px;font-weight:600;letter-spacing:0.08em;color:#888;margin-bottom:3px}
+.pp-sr-pill{
+  background:var(--org);color:#fff;
+  font-family:'Cabinet Grotesk',sans-serif;font-size:8px;font-weight:800;
+  letter-spacing:0.12em;text-transform:uppercase;
+  padding:3px 10px;border-radius:999px;
+}
+
+/* Red accent lines */
+.pp-vc-line{
+  position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);
+  height:1.5px;pointer-events:none;
+}
+.pp-vc-line-l{left:0;width:22%;background:linear-gradient(90deg,transparent,var(--org))}
+.pp-vc-line-r{right:0;width:22%;left:auto;background:linear-gradient(90deg,var(--org),transparent)}
+
+/* Bottom bar */
+.pp-vc-bar{
+  position:absolute;bottom:0;left:0;right:0;
+  background:var(--org);padding:10px 28px;
+  display:flex;align-items:center;gap:24px;z-index:2;
+}
+.pp-vc-bar-item{
+  display:flex;align-items:center;gap:6px;
+  font-family:'Cabinet Grotesk',sans-serif;font-size:11px;font-weight:800;
+  letter-spacing:0.06em;color:#fff;
+}
+
+/* BACK face */
+.pp-vc-back{
+  background:#f9f7f5;
+  transform:rotateY(180deg);
+}
+/* Shiny overlay back */
+.pp-vc-back::before{
+  content:'';position:absolute;inset:0;z-index:10;pointer-events:none;
+  background:linear-gradient(
+    225deg,
+    rgba(255,255,255,0.0) 0%,
+    rgba(255,255,255,0.30) 30%,
+    rgba(255,255,255,0.0) 50%,
+    rgba(255,255,255,0.10) 70%,
+    rgba(255,255,255,0.0) 100%
+  );
+}
+
+.pp-vc-back-body{
+  position:relative;z-index:1;padding:22px 28px;height:100%;
+  display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start;
+}
+.pp-vc-back-left{}
+.pp-vc-back-tagline{
+  font-family:'Cabinet Grotesk',sans-serif;font-size:13px;font-weight:900;
+  letter-spacing:-0.01em;text-transform:uppercase;color:#111;
+  max-width:200px;line-height:1.25;margin-bottom:16px;
+}
+.pp-vc-back-name{
+  font-family:'Cabinet Grotesk',sans-serif;font-size:22px;font-weight:900;
+  letter-spacing:-0.02em;color:#111;margin-bottom:2px;
+}
+.pp-vc-back-role{
+  font-size:10px;color:#555;font-weight:600;letter-spacing:0.06em;margin-bottom:12px;
+  border-bottom:1.5px solid var(--org);padding-bottom:10px;width:90%;
+}
+.pp-vc-back-info{display:flex;flex-direction:column;gap:6px}
+.pp-vc-back-row{
+  display:flex;align-items:center;gap:8px;
+  font-family:'Cabinet Grotesk',sans-serif;font-size:10px;font-weight:700;color:#333;
+}
+.pp-vc-back-icon{
+  width:18px;height:18px;border-radius:5px;background:var(--org-d);
+  display:flex;align-items:center;justify-content:center;
+  font-size:10px;flex-shrink:0;
+}
+
+/* QR placeholder */
+.pp-qr{
+  width:80px;height:80px;border-radius:10px;
+  background:#111;display:flex;align-items:center;justify-content:center;
+  font-size:8px;color:#fff;font-weight:700;letter-spacing:0.05em;text-align:center;
+  line-height:1.4;padding:4px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.pp-vc-back-logos{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.pp-vc-back-bar{
+  position:absolute;bottom:0;left:0;right:0;
+  background:var(--org);height:10px;border-radius:0 0 18px 18px;
+}
+
+/* Flip hint */
+.pp-flip-hint{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  font-family:var(--pfb);font-size:12px;font-weight:700;color:var(--faint);
+  margin-top:20px;
+  animation:ppFade 2s ease-in-out infinite;
+}
+@keyframes ppFade{0%,100%{opacity:0.5}50%{opacity:1}}
+
+/* ════════════════════════════════════════
+   ABOUT
+════════════════════════════════════════ */
+.pp-about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.pp-about-heading{
+  font-family:var(--pfd);font-size:clamp(32px,4vw,52px);
+  font-weight:700;letter-spacing:-0.025em;line-height:1.05;color:var(--txt);margin-bottom:24px;
+}
+.pp-about-body{font-family:var(--pfb);font-size:15px;line-height:1.85;color:var(--muted)}
+.pp-about-body p+p{margin-top:14px}
+
+/* Credentials */
+.pp-creds{margin-top:24px;border:1px solid var(--brd);border-radius:16px;overflow:hidden}
+.pp-cred{
+  display:flex;align-items:center;gap:14px;padding:14px 18px;
+  border-bottom:1px solid var(--brd);transition:all 0.3s;
+}
+.pp-cred:last-child{border-bottom:none}
+.pp-cred:hover{background:var(--em-d);transform:translateX(4px)}
+.pp-cred__ic{
+  width:36px;height:36px;border-radius:10px;flex-shrink:0;
+  background:var(--em-d);border:1px solid var(--em-b);
+  display:flex;align-items:center;justify-content:center;font-size:15px;
+}
+.pp-cred__t{font-family:var(--pfb);font-size:13px;font-weight:700;color:var(--txt);margin-bottom:2px}
+.pp-cred__s{font-family:var(--pfb);font-size:10px;color:var(--muted)}
+
+/* Metrics */
+.pp-metrics{display:grid;grid-template-columns:1fr 1fr;gap:2px;border:1px solid var(--brd);border-radius:16px;overflow:hidden}
+.pp-metric{background:var(--surf);padding:26px 22px;position:relative;transition:all 0.35s}
+.pp-metric::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--em);transition:width 0.45s var(--ease)}
+.pp-metric:hover{background:var(--em-d);box-shadow:inset 0 0 0 1px var(--em-b)}
+.pp-metric:hover::after{width:100%}
+.pp-metric__n{font-family:var(--pfd);font-size:36px;font-weight:700;color:var(--em);line-height:1;margin-bottom:6px}
+.pp-metric__l{font-family:var(--pfb);font-size:9px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted)}
+
+/* ════════════════════════════════════════
+   EXPERIENCE — CINEMATIC TIMELINE
+════════════════════════════════════════ */
+.pp-exp-list{display:flex;flex-direction:column}
+.pp-exp-item{
+  display:grid;grid-template-columns:180px 1fr;gap:40px;
+  padding:40px 0;border-bottom:1px solid var(--brd);
+  position:relative;
+  transition:background 0.3s;
+}
+.pp-exp-item:hover{background:linear-gradient(90deg,rgba(5,150,105,0.03),transparent)}
+.pp-exp-item::before{
+  content:'';position:absolute;left:180px;top:0;bottom:0;width:1px;
+  background:linear-gradient(to bottom,var(--em),transparent);opacity:0.15;
+}
+.pp-exp-role{font-family:var(--pfd);font-size:18px;font-weight:700;color:var(--txt);margin-bottom:4px}
+.pp-exp-co{font-family:var(--pfb);font-size:13px;font-weight:700;color:var(--em);margin-bottom:10px}
+.pp-exp-period{
+  display:inline-flex;align-items:center;gap:5px;
+  background:var(--em-d);border:1px solid var(--em-b);color:var(--em);
+  border-radius:999px;padding:4px 12px;
+  font-family:var(--pfb);font-size:10px;font-weight:700;letter-spacing:0.06em;
+}
+.pp-exp-loc{font-family:var(--pfb);font-size:11px;color:var(--faint);margin-top:5px}
+.pp-exp-pts{list-style:none;display:flex;flex-direction:column;gap:7px}
+.pp-exp-pts li{
+  display:flex;align-items:flex-start;gap:10px;
+  font-family:var(--pfb);font-size:13px;line-height:1.6;color:var(--muted);
+  transition:color 0.3s,transform 0.3s;
+}
+.pp-exp-pts li:hover{color:var(--txt);transform:translateX(4px)}
+.pp-exp-pts li::before{
+  content:'';width:6px;height:6px;border-radius:50%;background:var(--em);
+  flex-shrink:0;margin-top:7px;
+}
+
+/* ════════════════════════════════════════
+   EXPERTISE GRID
+════════════════════════════════════════ */
+.pp-exp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:2px}
+.pp-exp-card{
+  background:var(--surf);padding:32px 26px;position:relative;overflow:hidden;transition:all 0.35s;
+}
+.pp-exp-card::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--em);transition:width 0.45s var(--ease)}
+.pp-exp-card:hover{background:var(--em-d);box-shadow:inset 0 0 0 1px var(--em-b)}
+.pp-exp-card:hover::after{width:100%}
+.pp-exp-icon{font-size:26px;margin-bottom:18px;display:block;transition:transform 0.4s var(--spring)}
+.pp-exp-card:hover .pp-exp-icon{transform:scale(1.25) rotate(5deg)}
+.pp-exp-title{font-family:var(--pfd);font-size:16px;font-weight:700;color:var(--txt);margin-bottom:8px}
+.pp-exp-desc{font-family:var(--pfb);font-size:13px;line-height:1.7;color:var(--muted)}
+
+/* ════════════════════════════════════════
+   PROJECTS
+════════════════════════════════════════ */
+.pp-proj-list{display:flex;flex-direction:column}
+.pp-proj{
+  display:grid;grid-template-columns:46px 1fr auto;
+  align-items:center;gap:24px;padding:30px 0;
+  border-bottom:1px solid var(--brd);text-decoration:none;color:inherit;
+  position:relative;overflow:hidden;cursor:pointer;
+  transition:padding-left 0.4s var(--ease);
+}
+.pp-proj::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,var(--em-d),transparent 60%);
+  opacity:0;transition:opacity 0.4s;
+}
+.pp-proj:hover{padding-left:16px}
+.pp-proj:hover::before{opacity:1}
+.pp-proj__num{font-family:var(--pfb);font-size:10px;font-weight:700;letter-spacing:0.1em;color:var(--faint)}
+.pp-proj__tech{font-family:var(--pfb);font-size:9px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--em);margin-bottom:5px}
+.pp-proj__name{
+  font-family:var(--pfd);font-size:clamp(17px,2.2vw,26px);font-weight:700;
+  letter-spacing:-0.02em;color:var(--txt);transition:color 0.3s;
+  /* Text split on hover via underline */
+  position:relative;display:inline-block;
+}
+.pp-proj__name::after{
+  content:'';position:absolute;bottom:-2px;left:0;width:0;height:2px;
+  background:var(--em);transition:width 0.4s var(--ease);
+}
+.pp-proj:hover .pp-proj__name{color:var(--em)}
+.pp-proj:hover .pp-proj__name::after{width:100%}
+.pp-proj__desc{font-family:var(--pfb);font-size:12px;color:var(--muted);margin-top:5px;line-height:1.6}
+.pp-proj__year{font-family:var(--pfb);font-size:10px;font-weight:700;color:var(--faint);white-space:nowrap;padding-bottom:4px}
+
+/* ════════════════════════════════════════
+   SKILLS
+════════════════════════════════════════ */
+.pp-skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:2px}
+.pp-skill{
+  background:var(--surf);padding:22px 18px;position:relative;overflow:hidden;
+  transition:all 0.35s;cursor:default;
+}
+.pp-skill::before{
+  content:attr(data-sk);
+  position:absolute;bottom:-10px;right:-4px;
+  font-family:var(--pfd);font-size:44px;font-weight:700;
+  color:transparent;-webkit-text-stroke:1px rgba(0,0,0,0.04);
+  line-height:1;pointer-events:none;transition:-webkit-text-stroke 0.4s;
+}
+.pp-skill:hover{background:var(--em-d);box-shadow:inset 0 0 0 1px var(--em-b)}
+.pp-skill:hover::before{-webkit-text-stroke:1px rgba(5,150,105,0.18)}
+.pp-skill__icon{font-size:20px;margin-bottom:10px;display:block;transition:transform 0.4s var(--spring)}
+.pp-skill:hover .pp-skill__icon{transform:scale(1.3) rotate(-5deg)}
+.pp-skill__name{font-family:var(--pfd);font-size:14px;font-weight:700;color:var(--txt);margin-bottom:4px}
+.pp-skill__cat{font-family:var(--pfb);font-size:9px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--faint)}
+.pp-skill__bar{margin-top:10px;height:3px;background:var(--bg2);border-radius:2px;overflow:hidden}
+.pp-skill__fill{height:100%;background:linear-gradient(90deg,var(--em),var(--em2));border-radius:2px;width:0;transition:width 1.2s var(--ease)}
+.pp-skill.vis .pp-skill__fill{width:var(--pct)}
+
+/* ════════════════════════════════════════
+   EDUCATION
+════════════════════════════════════════ */
+.pp-edu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.pp-edu-card{
+  background:var(--surf);border:1px solid var(--brd);border-radius:20px;padding:28px 24px;
+  position:relative;overflow:hidden;transition:all 0.35s;
+}
+.pp-edu-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--em),var(--em2));border-radius:20px 20px 0 0}
+.pp-edu-card:hover{transform:translateY(-5px);box-shadow:0 16px 48px rgba(0,0,0,0.1);border-color:var(--em-b)}
+.pp-edu-deg{font-family:var(--pfd);font-size:16px;font-weight:700;color:var(--txt);margin-bottom:6px}
+.pp-edu-sch{font-family:var(--pfb);font-size:12px;font-weight:700;color:var(--em);margin-bottom:10px}
+.pp-edu-period{
+  display:inline-flex;align-items:center;background:var(--em-d);
+  border-radius:999px;padding:4px 12px;
+  font-family:var(--pfb);font-size:10px;font-weight:700;color:var(--em);margin-bottom:12px;
+}
+.pp-edu-note{font-family:var(--pfb);font-size:12px;color:var(--muted);line-height:1.65}
+
+/* ════════════════════════════════════════
+   CERTIFICATIONS
+════════════════════════════════════════ */
+.pp-cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.pp-cert{
+  display:flex;align-items:flex-start;gap:12px;
+  background:var(--surf);border:1px solid var(--brd);border-radius:14px;padding:16px 18px;
+  transition:all 0.35s;
+}
+.pp-cert:hover{border-color:var(--em-b);background:var(--em-d);transform:translateY(-3px);box-shadow:var(--shadow-em)}
+.pp-cert__ic{
+  width:36px;height:36px;border-radius:10px;flex-shrink:0;
+  background:var(--acc-d);border:1px solid var(--acc-b);
+  display:flex;align-items:center;justify-content:center;font-size:15px;
+}
+.pp-cert__n{font-family:var(--pfb);font-size:13px;font-weight:700;color:var(--txt);margin-bottom:4px}
+.pp-cert__i{font-family:var(--pfb);font-size:11px;color:var(--em);margin-bottom:3px}
+.pp-cert__d{font-family:var(--pfb);font-size:10px;color:var(--faint)}
+
+/* ════════════════════════════════════════
+   CONTACT
+════════════════════════════════════════ */
+.pp-contact-glow{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 100%,var(--em-d),transparent);pointer-events:none}
+.pp-contact-h{
+  font-family:var(--pfd);font-size:clamp(40px,7vw,88px);
+  font-weight:700;letter-spacing:-0.03em;line-height:0.92;color:var(--txt);margin-bottom:24px;
+}
+.pp-contact-h em{font-style:italic;font-family:var(--pfs);color:var(--em)}
+
+/* ════════════════════════════════════════
+   FOOTER
+════════════════════════════════════════ */
+.pp-footer{
+  padding:22px 52px;border-top:1px solid var(--brd);
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+}
+.pp-footer__copy{font-family:var(--pfb);font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--faint)}
+.pp-footer__links{display:flex;gap:18px}
+.pp-footer__links a{font-family:var(--pfb);font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--faint);text-decoration:none;transition:color 0.3s}
+.pp-footer__links a:hover{color:var(--em)}
+
+/* ════════════════════════════════════════
+   KEYFRAMES
+════════════════════════════════════════ */
+@keyframes ppFU  {from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes ppFL  {from{opacity:0;transform:translateX(40px)} to{opacity:1;transform:none}}
+
+/* ════════════════════════════════════════
+   HEADINGS
+════════════════════════════════════════ */
+.pp-h2{font-family:var(--pfd);font-weight:700;font-size:clamp(36px,5vw,64px);line-height:0.95;letter-spacing:-0.03em;color:var(--txt)}
+.pp-sec-gap{margin-bottom:48px}
+
+/* ════════════════════════════════════════
+   MOUSE PARALLAX LAYERS
+════════════════════════════════════════ */
+[data-mouse]{will-change:transform;transition:transform 0.12s linear}
+
+/* ════════════════════════════════════════
+   RESPONSIVE
+════════════════════════════════════════ */
+@media(max-width:1100px){
+  .pp-hero{grid-template-columns:1fr;text-align:center;padding:140px 28px 80px}
+  .pp-avail,.pp-hero__actions,.pp-hero__badges{justify-content:center}
+  .pp-hero__brand{justify-content:center}
+  .pp-hero__tagline{margin:0 auto 40px}
+  .pp-hero__visual{max-width:480px;margin:48px auto 0}
+  .pp-about-grid{grid-template-columns:1fr;gap:48px}
+  .pp-exp-item{grid-template-columns:1fr;gap:16px}
+  .pp-exp-item::before{display:none}
+  .pp-card-section{padding:80px 24px}
+}
+@media(max-width:768px){
+  .pp-section{padding:72px 24px}
+  .pp-hero{padding:130px 20px 64px}
+  .pp-metrics{grid-template-columns:1fr 1fr}
+  .pp-photo-inner{grid-template-columns:1fr}
+  .pp-photo-side{min-height:260px}
+  .pp-nav__links{display:none}
+  .pp-nav__back{display:none}
+  .pp-footer{flex-direction:column;text-align:center;padding:20px}
+  .sticky-cta{bottom:16px;right:16px}
+  .pp-vc-back-body{grid-template-columns:1fr}
+  .pp-qr{display:none}
+}
+@media(max-width:500px){
+  .pp-metrics{grid-template-columns:1fr}
+  .pp-proj{grid-template-columns:36px 1fr}
+  .pp-proj__year{display:none}
+}
+@media(hover:none){
+  .pp-proj:hover,.pp-skill:hover,.pp-exp-card:hover,.pp-cred:hover,.pp-metric:hover{transform:none!important}
+}
+</style>
+
+<!-- STICKY CTA -->
+<div class="sticky-cta">
+  <a href={`https://wa.me/${wa}?text=Hello+Milton`} class="sticky-btn sticky-btn-wa" data-tip="WhatsApp" aria-label="WhatsApp">💬</a>
+  <a href={`tel:${phone}`} class="sticky-btn sticky-btn-ph" data-tip="Call Now" aria-label="Call">📞</a>
+  <button class="sticky-btn sticky-btn-tp" data-tip="Back to top" id="backTopBtn" aria-label="Back to top">↑</button>
+</div>
+
+<div class="pp">
+  <div class="pp-glow" id="ppGlow"></div>
+  <div class="pp-pt" id="ppPt"></div>
+
+  <!-- NAV -->
+  <header class="pp-nav" id="ppNav">
+    <a href="/" class="pp-nav__logo">
+      <div class="pp-nav__icon">💊</div>
+      <div>
+        <div class="pp-nav__name">Shri Ram Medical</div>
+        <div class="pp-nav__sub">Pharmacist Profile</div>
+      </div>
+    </a>
+    <ul class="pp-nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="/" class="pp-nav__back" id="ppBack">← Back to Store</a>
+      <button class="pp-nav__mob" id="ppMenuOpen" aria-label="Menu">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none">
+          <rect width="18" height="1.5" rx="1" fill="currentColor"/>
+          <rect y="5.25" width="12" height="1.5" rx="1" fill="currentColor"/>
+          <rect y="10.5" width="18" height="1.5" rx="1" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- DRAWER -->
+  <div class="pp-drawer" id="ppDrawer">
+    <div class="pp-dov" id="ppDov"></div>
+    <div class="pp-dpanel">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:40px">
+        <div class="pp-nav__logo">
+          <div class="pp-nav__icon">💊</div>
+          <div><div class="pp-nav__name">Milton Biswas</div></div>
+        </div>
+        <button class="pp-dclose" id="ppMenuClose">✕</button>
+      </div>
+      <nav style="display:flex;flex-direction:column;flex:1">
+        <a href="#about"      class="pp-dlink">About <span style="color:var(--em)">→</span></a>
+        <a href="#experience" class="pp-dlink">Experience <span style="color:var(--em)">→</span></a>
+        <a href="#expertise"  class="pp-dlink">Expertise <span style="color:var(--em)">→</span></a>
+        <a href="#projects"   class="pp-dlink">Projects <span style="color:var(--em)">→</span></a>
+        <a href="#skills"     class="pp-dlink">Skills <span style="color:var(--em)">→</span></a>
+        <a href="#contact"    class="pp-dlink">Contact <span style="color:var(--em)">→</span></a>
+      </nav>
+      <div style="margin-top:36px;padding-top:24px;border-top:1px solid var(--brd);display:flex;flex-direction:column;gap:10px">
+        <a href={`https://wa.me/${wa}`} class="ppbtn ppbtn-em" style="justify-content:center">WhatsApp Me</a>
+        <a href="/" class="ppbtn ppbtn-out" style="justify-content:center">← Store</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════ HERO ══════ -->
+  <section class="pp-hero" id="heroSection">
+    <div class="pp-hero__orb1" data-mouse="0.04" aria-hidden="true"></div>
+    <div class="pp-hero__orb2" data-mouse="-0.03" aria-hidden="true"></div>
+
+    <div class="pp-hero__content">
+      <div class="pp-avail">
+        <span class="pp-avail-dot"></span>
+        On Duty · 24/7 · Shri Ram Medical
+      </div>
+      <p class="pp-hero__brand">Where Care Meets Professional Integrity</p>
+      <h1 class="pp-hero__name">
+        Milton<br/>
+        <span class="outline">Biswas</span>
+      </h1>
+      <p class="pp-hero__role">Registered Pharmacist &amp; Full-Stack Developer</p>
+      <p class="pp-hero__tagline">
+        B.Pharm · M.Pharm Pharmaceutics (ongoing) · 8 years building the web.<br/>
+        Trusted healthcare solutions with ethics &amp; care.
+      </p>
+      <div class="pp-hero__actions">
+        <a href={`https://wa.me/${wa}?text=Hello+Milton`} class="ppbtn ppbtn-em ppbtn-lg magnetic">WhatsApp Me</a>
+        <a href={`tel:${phone}`} class="ppbtn ppbtn-org ppbtn-lg magnetic">{phone}</a>
+        <a href={siteUrl} class="ppbtn ppbtn-out ppbtn-lg magnetic" target="_blank" rel="noopener">🌐 Portfolio</a>
+      </div>
+      <div class="pp-hero__badges">
+        <span class="pp-badge em">💊 Certified Pharmacist</span>
+        <span class="pp-badge em">🏥 M.Pharm (Ongoing)</span>
+        <span class="pp-badge acc">💻 Full-Stack Dev</span>
+        <span class="pp-badge acc">📊 Power BI · SQL</span>
+        <span class="pp-badge org">📍 Abu Road, Rajasthan</span>
+        <span class="pp-badge org">📷 @miltonbiswasx</span>
+      </div>
+    </div>
+
+    <!-- PHOTO CARD -->
+    <div class="pp-hero__visual" data-mouse="0.025">
+      <div class="pp-photo-stack" id="photoStack">
+        <div class="pp-photo-layer1"></div>
+        <div class="pp-photo-layer2"></div>
+        <div class="pp-photo-card" id="photoCard">
+          <div class="pp-photo-inner">
+            <div class="pp-photo-side">
+              <img src="/PHARMA.png" alt="Milton Biswas" />
+            </div>
+            <div class="pp-photo-info">
+              <div>
+                <div class="pp-photo-name">Milton <span>Biswas</span></div>
+                <div class="pp-photo-role">Pharmacist &amp; Developer</div>
+                <div class="pp-photo-stats">
+                  <div class="pp-stat-item">
+                    <div class="pp-stat-ic">💊</div>
+                    <div><div class="pp-stat-n">10K+</div><div class="pp-stat-l">Medicines Stocked</div></div>
+                  </div>
+                  <div class="pp-stat-item">
+                    <div class="pp-stat-ic">🏥</div>
+                    <div><div class="pp-stat-n">50+</div><div class="pp-stat-l">Clinics Supplied</div></div>
+                  </div>
+                  <div class="pp-stat-item">
+                    <div class="pp-stat-ic">💻</div>
+                    <div><div class="pp-stat-n">8+</div><div class="pp-stat-l">Dev Years</div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="pp-photo-contacts">
+                <a href={`tel:${phone}`}>📞 {phone}</a>
+                <a href={`tel:${phone2}`}>📞 {phone2}</a>
+                <a href={`mailto:${email}`}>✉️ {email}</a>
+                <a href={siteUrl} target="_blank" rel="noopener">🌐 Portfolio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pp-float-tags">
+          <div class="pp-ftag"><span class="pp-ftag-dot" style="background:var(--em)"></span>Available for Projects</div>
+          <div class="pp-ftag"><span class="pp-ftag-dot" style="background:var(--acc)"></span>Full-Stack Dev</div>
+          <div class="pp-ftag"><span class="pp-ftag-dot" style="background:var(--org)"></span>M.Pharm</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="pp-ticker" aria-hidden="true">
+    <div class="pp-ticker__track">
+      {[...ticker,...ticker].map(t=>(
+        <span class="pp-ticker__item"><span class="pp-ticker__dot"></span>{t}</span>
+      ))}
+    </div>
+  </div>
+
+  <!-- ══════ VISITING CARD ══════ -->
+  <section class="pp-card-section" id="visitcard">
+    <div class="pp-card-bg"></div>
+    <div class="pp-inner" style="position:relative;z-index:1;text-align:center">
+      <div class="pp-chip pp-chip-org" style="margin:0 auto 20px" data-pp="up">Business Card</div>
+      <h2 class="pp-h2 pp-sec-gap" data-pp="up" data-ppd="1">Visiting Card</h2>
+      <p style="font-family:var(--pfb);font-size:14px;color:var(--muted);margin-bottom:40px" data-pp="up" data-ppd="2">
+        Hover over the card to flip it ✨
+      </p>
+
+      <!-- 3D FLIP CARD -->
+      <div class="pp-vc-scene" id="vcScene" data-pp="scale" data-ppd="3">
+        <div class="pp-vc-card" id="vcCard">
+
+          <!-- FRONT -->
+          <div class="pp-vc-face pp-vc-front">
+            <!-- Red accent lines -->
+            <div class="pp-vc-line pp-vc-line-l" style="top:42%"></div>
+            <div class="pp-vc-line pp-vc-line-r" style="top:42%"></div>
+
+            <div class="pp-vc-front-body">
+              <div class="pp-vc-front-logos">
+                <!-- Milton Biswas brand -->
+                <div class="pp-mb-logo">
+                  <div class="pp-mb-chevron">&#10094;&#10094;</div>
+                  <div class="pp-mb-text-wrap">
+                    <div class="pp-mb-name">MILTON<sup style="font-size:7px">®</sup><br/>BISWAS</div>
+                    <div class="pp-mb-tag">WHERE CARE MEETS<br/>PROFESSIONAL INTEGRITY.</div>
+                  </div>
+                </div>
+                <div class="pp-vc-x">X</div>
+                <!-- Shri Ram -->
+                <div class="pp-sr-wrap">
+                  <div class="pp-sr-sub">Wholesale &amp; Retail Store</div>
+                  <div class="pp-sr-name">SHRI RAM<sup style="font-size:8px">®</sup></div>
+                  <div class="pp-sr-pill">MEDICAL</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom bar -->
+            <div class="pp-vc-bar">
+              <div class="pp-vc-bar-item">📷 MILTONBISWASX</div>
+              <div class="pp-vc-bar-item">💬 +916377603244</div>
+              <div class="pp-vc-bar-item">📞 +917300117160</div>
+            </div>
+          </div>
+
+          <!-- BACK -->
+          <div class="pp-vc-face pp-vc-back">
+            <div class="pp-vc-back-body">
+              <div class="pp-vc-back-left">
+                <div class="pp-vc-back-tagline">TRUSTED HEALTHCARE SOLUTIONS WITH ETHICS &amp; CARE.</div>
+                <div class="pp-vc-back-name">MILTON BISWAS</div>
+                <div class="pp-vc-back-role">Registered Pharmacist &amp; Healthcare Consultant</div>
+                <div class="pp-vc-back-info">
+                  <div class="pp-vc-back-row"><div class="pp-vc-back-icon">📞</div>+916377603244</div>
+                  <div class="pp-vc-back-row"><div class="pp-vc-back-icon">📞</div>+917300117160</div>
+                  <div class="pp-vc-back-row"><div class="pp-vc-back-icon">✉️</div>MILTONBISWASX@GMAIL.COM</div>
+                  <div class="pp-vc-back-row"><div class="pp-vc-back-icon">🌐</div>miltonbiswas.vercel.app</div>
+                  <div class="pp-vc-back-row"><div class="pp-vc-back-icon">🏠</div>{address}</div>
+                </div>
+              </div>
+              <!-- Right: logos + QR -->
+              <div class="pp-vc-back-logos">
+                <div class="pp-mb-logo" style="justify-content:flex-end">
+                  <div class="pp-mb-chevron" style="font-size:20px">&#10094;&#10094;</div>
+                  <div class="pp-mb-text-wrap">
+                    <div class="pp-mb-name" style="font-size:11px">MILTON<sup style="font-size:6px">®</sup><br/>BISWAS</div>
+                    <div class="pp-mb-tag" style="font-size:6px">WHERE CARE MEETS<br/>PROFESSIONAL INTEGRITY.</div>
+                  </div>
+                </div>
+                <div class="pp-sr-wrap" style="align-items:flex-end">
+                  <div class="pp-sr-sub" style="font-size:7px">Wholesale &amp; Retail Store</div>
+                  <div class="pp-sr-name" style="font-size:14px">SHRI RAM<sup style="font-size:6px">®</sup></div>
+                  <div class="pp-sr-pill" style="font-size:6px">MEDICAL</div>
+                </div>
+                <!-- QR placeholder (actual QR would be an image) -->
+                <div class="pp-qr">SCAN<br/>FOR<br/>PROFILE<br/>QR CODE</div>
+              </div>
+            </div>
+            <div class="pp-vc-back-bar"></div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="pp-flip-hint" data-pp="fade" data-ppd="4">
+        <span>Hover to flip</span>
+        <span>↔</span>
+        <span>Touch to flip on mobile</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ ABOUT ══════ -->
+  <section id="about" class="pp-section">
+    <div class="pp-blob" style="width:400px;height:400px;background:radial-gradient(circle,rgba(5,150,105,0.07),transparent 70%);top:-100px;right:-100px" aria-hidden="true"></div>
+    <div class="pp-inner">
+      <div class="pp-about-grid">
+        <div>
+          <div class="pp-chip" data-pp="up">Who I am</div>
+          <h2 class="pp-about-heading" data-pp="up" data-ppd="1">Pharmacist.<br/>Developer.<br/>Problem Solver.</h2>
+          <div class="pp-about-body" data-pp="up" data-ppd="2">
+            <p>I'm Milton Biswas — licensed pharmacist managing Shri Ram Medical, Sirohi's most trusted wholesale and retail pharmacy, while building software as a full-stack developer for 8+ years.</p>
+            <p>Currently pursuing M.Pharm in Pharmaceutics at Madhav University, I bridge pharmaceutical science with modern technology — from pharmacy automation to AI-assisted tools.</p>
+          </div>
+          <div class="pp-creds" data-pp="up" data-ppd="3">
+            <div class="pp-cred"><div class="pp-cred__ic">💊</div><div><div class="pp-cred__t">Licensed Pharmacist</div><div class="pp-cred__s">Rajasthan Drug Control · Active Registration</div></div></div>
+            <div class="pp-cred"><div class="pp-cred__ic">🎓</div><div><div class="pp-cred__t">M.Pharm Pharmaceutics (Ongoing)</div><div class="pp-cred__s">Madhav University · 2024–Present</div></div></div>
+            <div class="pp-cred"><div class="pp-cred__ic">🏥</div><div><div class="pp-cred__t">Shri Ram Medical &amp; General Store</div><div class="pp-cred__s">Sirodi, Near Asawa Road, Sirohi Highway</div></div></div>
+            <div class="pp-cred"><div class="pp-cred__ic">💻</div><div><div class="pp-cred__t">Full-Stack Developer — 8+ Years</div><div class="pp-cred__s">Python · Django · React · Laravel · WordPress · Firebase</div></div></div>
+            <div class="pp-cred"><div class="pp-cred__ic">📊</div><div><div class="pp-cred__t">Data &amp; Analytics</div><div class="pp-cred__s">Power BI · SQL (HackerRank Certified) · Data Visualization</div></div></div>
+          </div>
+        </div>
+        <div class="pp-metrics" data-pp="right" data-ppd="2">
+          <div class="pp-metric"><div class="pp-metric__n">10K+</div><div class="pp-metric__l">Medicines Stocked</div></div>
+          <div class="pp-metric"><div class="pp-metric__n">50+</div><div class="pp-metric__l">Clinics Supplied</div></div>
+          <div class="pp-metric"><div class="pp-metric__n">8+</div><div class="pp-metric__l">Dev Years</div></div>
+          <div class="pp-metric"><div class="pp-metric__n">24/7</div><div class="pp-metric__l">On Duty</div></div>
+          <div class="pp-metric"><div class="pp-metric__n">7+</div><div class="pp-metric__l">Projects Shipped</div></div>
+          <div class="pp-metric"><div class="pp-metric__n">8</div><div class="pp-metric__l">Certifications</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ EXPERIENCE ══════ -->
+  <section id="experience" class="pp-section">
+    <div class="pp-inner">
+      <div class="pp-chip" data-pp="up">Career</div>
+      <h2 class="pp-h2 pp-sec-gap" data-pp="up" data-ppd="1">Experience</h2>
+      <div class="pp-exp-list">
+        {experience.map((e,i) => (
+          <div class="pp-exp-item" data-pp="up" data-ppd={String((i%3)+1)}>
+            <div>
+              <div class="pp-exp-period">{e.period}</div>
+              <div class="pp-exp-loc">📍 {e.loc}</div>
+            </div>
+            <div>
+              <div class="pp-exp-role">{e.role}</div>
+              <div class="pp-exp-co">{e.company}</div>
+              <ul class="pp-exp-pts">
+                {e.points.map(pt => <li>{pt}</li>)}
+              </ul>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ EXPERTISE ══════ -->
+  <section id="expertise" class="pp-section">
+    <div class="pp-blob" style="width:350px;height:350px;background:radial-gradient(circle,rgba(192,92,42,0.06),transparent 70%);bottom:-80px;left:-80px" aria-hidden="true"></div>
+    <div class="pp-inner">
+      <div class="pp-chip" data-pp="up">What I Do</div>
+      <h2 class="pp-h2 pp-sec-gap" data-pp="up" data-ppd="1">Expertise</h2>
+      <div class="pp-exp-grid">
+        {[
+          {icon:"💊",title:"Clinical Dispensing",    desc:"Accurate prescription fulfillment with patient counselling and drug safety checks."},
+          {icon:"📦",title:"Wholesale Supply Chain", desc:"Cold-chain logistics and bulk procurement for 50+ clinics across Sirohi district."},
+          {icon:"🏥",title:"Hospital Infrastructure",desc:"End-to-end wholesale distribution — serving hospitals and nursing homes."},
+          {icon:"🧪",title:"Drug Interaction Review",desc:"Reviewing pharmaceutical combinations to ensure complete patient safety."},
+          {icon:"📋",title:"Regulatory Compliance",  desc:"Licensed under Rajasthan Drug Control Authority — all operations by the book."},
+          {icon:"💻",title:"Healthcare Tech",        desc:"Building digital tools — inventory systems, patient portals, pharmacy automation."},
+        ].map((e,i) => (
+          <div class="pp-exp-card" data-pp="up" data-ppd={String((i%3)+1)}>
+            <span class="pp-exp-icon">{e.icon}</span>
+            <div class="pp-exp-title">{e.title}</div>
+            <div class="pp-exp-desc">{e.desc}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ PROJECTS ══════ -->
+  <section id="projects" class="pp-section">
+    <div class="pp-inner">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:48px;flex-wrap:wrap;gap:16px">
+        <div>
+          <div class="pp-chip" data-pp="up">Portfolio</div>
+          <h2 class="pp-h2" data-pp="up" data-ppd="1">Built Things</h2>
+        </div>
+        <span style="font-family:var(--pfb);font-size:10px;font-weight:700;letter-spacing:0.18em;color:var(--faint);padding-bottom:8px">{projects.length} projects</span>
+      </div>
+      <div class="pp-proj-list">
+        {projects.map(p => (
+          <a href={p.link} class="pp-proj" data-pp="up">
+            <span class="pp-proj__num">{p.num}</span>
+            <div>
+              <div class="pp-proj__tech">{p.tech}</div>
+              <div class="pp-proj__name">{p.name}</div>
+              <div class="pp-proj__desc">{p.desc}</div>
+            </div>
+            <span class="pp-proj__year">{p.year}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ SKILLS ══════ -->
+  <section id="skills" class="pp-section">
+    <div class="pp-inner">
+      <div class="pp-chip" data-pp="up">Tech Stack</div>
+      <h2 class="pp-h2 pp-sec-gap" data-pp="up" data-ppd="1">Skills</h2>
+      <div class="pp-skills-grid">
+        {skills.map((s,i) => (
+          <div class="pp-skill" data-sk={s.name.split("/")[0].trim().toUpperCase()} style={`--pct:${s.level}%`} data-pp="up" data-ppd={String((i%5)+1)}>
+            <span class="pp-skill__icon">{s.icon}</span>
+            <div class="pp-skill__name">{s.name}</div>
+            <div class="pp-skill__cat">{s.cat}</div>
+            <div class="pp-skill__bar"><div class="pp-skill__fill"></div></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ EDUCATION ══════ -->
+  <section id="education" class="pp-section">
+    <div class="pp-inner">
+      <div class="pp-chip" data-pp="up">Academic</div>
+      <h2 class="pp-h2 pp-sec-gap" data-pp="up" data-ppd="1">Education</h2>
+      <div class="pp-edu-grid">
+        {education.map((e,i) => (
+          <div class="pp-edu-card" data-pp="up" data-ppd={String((i%3)+1)}>
+            <div class="pp-edu-deg">{e.deg}</div>
+            <div class="pp-edu-sch">{e.school}</div>
+            <div class="pp-edu-period">{e.period}</div>
+            <div class="pp-edu-note">{e.note}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ CERTIFICATIONS ══════ -->
+  <section class="pp-section">
+    <div class="pp-inner">
+      <div class="pp-chip pp-chip-org" data-pp="up">Credentials</div>
+      <h2 class="pp-h2 pp-sec-gap" data-pp="up" data-ppd="1">Certifications</h2>
+      <div class="pp-cert-grid">
+        {certs.map((c,i) => (
+          <div class="pp-cert" data-pp="up" data-ppd={String((i%4)+1)}>
+            <div class="pp-cert__ic">🏅</div>
+            <div>
+              <div class="pp-cert__n">{c.name}</div>
+              <div class="pp-cert__i">{c.issuer}</div>
+              <div class="pp-cert__d">{c.date}</div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ CONTACT ══════ -->
+  <section id="contact" class="pp-section" style="text-align:center;position:relative">
+    <div class="pp-contact-glow"></div>
+    <div class="pp-inner" style="position:relative;z-index:1;max-width:720px">
+      <div class="pp-chip" style="margin:0 auto 20px" data-pp="fade">Get in touch</div>
+      <div class="pp-contact-h" data-pp="up">
+        Let's Build<br/><em>Something Real</em>
+      </div>
+      <p style="font-family:var(--pfb);font-size:15px;color:var(--muted);max-width:440px;margin:0 auto 40px;line-height:1.8" data-pp="up" data-ppd="1">
+        Open to freelance, collaborations, wholesale partnerships, and full-time roles. Reach out directly.
+      </p>
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:40px" data-pp="up" data-ppd="2">
+        <a href={`https://wa.me/${wa}?text=Hello+Milton`} class="ppbtn ppbtn-em ppbtn-lg magnetic">💬 WhatsApp</a>
+        <a href={`tel:${phone}`} class="ppbtn ppbtn-org ppbtn-lg magnetic">📞 Call</a>
+        <a href={`mailto:${email}`} class="ppbtn ppbtn-dark ppbtn-lg magnetic">✉️ Email</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px" data-pp="fade" data-ppd="3">
+        <span style="font-family:var(--pfb);font-size:12px;color:var(--faint)">📍 {address}</span>
+        <span style="font-family:var(--pfb);font-size:12px;color:var(--faint)">🕐 Open 24/7</span>
+        <a href={`mailto:${emailCard}`} class="pp-alink" style="font-size:12px">{emailCard}</a>
+        <a href={siteUrl} class="pp-alink" style="font-size:12px" target="_blank" rel="noopener">miltonbiswas.vercel.app</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="pp-footer">
+    <span class="pp-footer__copy">© 2026 Milton Biswas · Web Developer &amp; Pharmacist · Shri Ram Medical, Sirohi</span>
+    <div class="pp-footer__links">
+      <a href="/">Store</a>
+      <a href={`tel:${phone}`}>Call</a>
+      <a href={`https://wa.me/${wa}`}>WhatsApp</a>
+      <a href={`mailto:${email}`}>Email</a>
+    </div>
+  </footer>
+
+</div><!-- /pp -->
+
+<script is:inline>
+(function(){
+"use strict";
+
+/* ── Breakpoint ── */
+const wide=()=>window.innerWidth>=1024;
+const ppBack=document.getElementById("ppBack");
+const setBreak=()=>{ if(ppBack) ppBack.style.display=wide()?"block":"none"; };
+setBreak(); window.addEventListener("resize",setBreak,{passive:true});
+
+/* ── LERP cursor glow ── */
+const glow=document.getElementById("ppGlow");
+let mx=0,my=0,gx=0,gy=0;
+window.addEventListener("mousemove",e=>{mx=e.clientX;my=e.clientY;});
+(function loop(){
+  gx+=(mx-gx)*0.06;gy+=(my-gy)*0.06;
+  if(glow){glow.style.left=gx+"px";glow.style.top=gy+"px";}
+  requestAnimationFrame(loop);
+})();
+
+/* ── Mouse parallax layers ── */
+const parallaxEls=document.querySelectorAll("[data-mouse]");
+window.addEventListener("mousemove",e=>{
+  const cx=window.innerWidth/2,cy=window.innerHeight/2;
+  const dx=e.clientX-cx,dy=e.clientY-cy;
+  parallaxEls.forEach(el=>{
+    const str=parseFloat(el.dataset.mouse)||0.02;
+    el.style.transform=`translate(${dx*str}px,${dy*str}px)`;
+  });
+},{passive:true});
+
+/* ── Nav shrink ── */
+const nav=document.getElementById("ppNav");
+window.addEventListener("scroll",()=>{ nav&&nav.classList.toggle("shrunk",window.scrollY>80); },{passive:true});
+
+/* ── Drawer ── */
+const drawer=document.getElementById("ppDrawer"),
+      dov=document.getElementById("ppDov"),
+      openBtn=document.getElementById("ppMenuOpen"),
+      closeBtn=document.getElementById("ppMenuClose");
+const openD=()=>{drawer&&drawer.classList.add("open");document.body.style.overflow="hidden";};
+const closeD=()=>{drawer&&drawer.classList.remove("open");document.body.style.overflow="";};
+openBtn&&openBtn.addEventListener("click",openD);
+closeBtn&&closeBtn.addEventListener("click",closeD);
+dov&&dov.addEventListener("click",closeD);
+document.querySelectorAll(".pp-dlink").forEach(l=>l.addEventListener("click",closeD));
+
+/* ── Smooth scroll ── */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener("click",function(e){
+    const t=document.querySelector(this.getAttribute("href"));
+    if(t){e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-88,behavior:"smooth"});}
+  });
+});
+
+/* ── Page transition ── */
+const pt=document.getElementById("ppPt");
+document.querySelectorAll("a[href]:not([href^='#']):not([href^='tel']):not([href^='mailto']):not([href^='http']):not([target])").forEach(a=>{
+  if(a.hostname===location.hostname&&!a.href.includes("wa.me")){
+    a.addEventListener("click",function(e){
+      e.preventDefault();const h=this.href;
+      if(pt){pt.classList.remove("leaving");pt.classList.add("entering");setTimeout(()=>{window.location.href=h;},480);}
+    });
+  }
+});
+if(pt){pt.classList.add("leaving");setTimeout(()=>pt.classList.remove("leaving"),600);}
+
+/* ── Scroll reveal + skill bars ── */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add("vis");
+      if(e.target.classList.contains("pp-skill")){
+        const f=e.target.querySelector(".pp-skill__fill");
+        if(f)f.style.width=e.target.style.getPropertyValue("--pct");
+      }
+      io.unobserve(e.target);
+    }
+  });
+},{threshold:0.08});
+document.querySelectorAll("[data-pp],.pp-skill").forEach(el=>io.observe(el));
+
+/* ── Magnetic buttons ── */
+document.querySelectorAll(".magnetic").forEach(btn=>{
+  btn.addEventListener("mousemove",e=>{
+    const r=btn.getBoundingClientRect();
+    const x=(e.clientX-(r.left+r.width/2))*0.22;
+    const y=(e.clientY-(r.top+r.height/2))*0.22;
+    btn.style.transform=`translate(${x}px,${y}px) scale(1.04)`;
+  });
+  btn.addEventListener("mouseleave",()=>{btn.style.transform="";});
+});
+
+/* ── 3D tilt photo card ── */
+const photoCard=document.getElementById("photoCard");
+const photoStack=document.getElementById("photoStack");
+if(photoCard&&photoStack&&window.matchMedia("(hover:hover)").matches){
+  photoStack.addEventListener("mousemove",e=>{
+    const r=photoStack.getBoundingClientRect();
+    const dx=(e.clientX-(r.left+r.width/2))/(r.width/2);
+    const dy=(e.clientY-(r.top+r.height/2))/(r.height/2);
+    photoCard.style.transform=`perspective(900px) rotateY(${dx*6}deg) rotateX(${-dy*6}deg) translateY(-6px)`;
+  });
+  photoStack.addEventListener("mouseleave",()=>{
+    photoCard.style.transition="transform 0.6s cubic-bezier(0.22,1,0.36,1)";
+    photoCard.style.transform="perspective(900px) rotateY(0) rotateX(0) translateY(0)";
+    setTimeout(()=>{ photoCard.style.transition=""; },600);
+  });
+}
+
+/* ── Visiting card FLIP ── */
+const vcScene=document.getElementById("vcScene");
+const vcCard=document.getElementById("vcCard");
+let vcFlipped=false;
+
+if(vcScene&&vcCard){
+  /* Mouse: tilt towards cursor (both sides) */
+  vcScene.addEventListener("mousemove",e=>{
+    const r=vcScene.getBoundingClientRect();
+    const cx=(e.clientX-r.left)/r.width;  // 0–1
+    const cy=(e.clientY-r.top)/r.height;
+    const tx=(cx-0.5)*20;  // tilt on Y
+    const ty=(cy-0.5)*-12; // tilt on X
+    if(!vcFlipped){
+      vcCard.style.transition="transform 0.15s linear";
+      vcCard.style.transform=`rotateY(${tx}deg) rotateX(${ty}deg)`;
+    } else {
+      vcCard.style.transition="transform 0.15s linear";
+      vcCard.style.transform=`rotateY(${180+tx}deg) rotateX(${ty}deg)`;
+    }
+  });
+
+  vcScene.addEventListener("mouseleave",()=>{
+    vcCard.style.transition="transform 0.7s cubic-bezier(0.45,0.05,0.55,0.95)";
+    vcCard.style.transform=vcFlipped?"rotateY(180deg)":"rotateY(0deg)";
+  });
+
+  /* Click/touch to toggle flip */
+  const doFlip=()=>{
+    vcFlipped=!vcFlipped;
+    vcCard.style.transition="transform 0.85s cubic-bezier(0.45,0.05,0.55,0.95)";
+    vcCard.style.transform=vcFlipped?"rotateY(180deg)":"rotateY(0deg)";
+  };
+
+  vcScene.addEventListener("click",doFlip);
+  vcScene.addEventListener("touchend",e=>{e.preventDefault();doFlip();},{passive:false});
+
+  /* CSS hover also triggers flip */
+  vcScene.addEventListener("mouseenter",()=>{
+    if(!vcFlipped){
+      vcCard.style.transition="transform 0.85s cubic-bezier(0.45,0.05,0.55,0.95)";
+      vcCard.style.transform="rotateY(180deg)";
+      vcFlipped=true;
+    }
+  });
+  vcScene.addEventListener("mouseleave",()=>{
+    if(vcFlipped){
+      vcCard.style.transition="transform 0.85s cubic-bezier(0.45,0.05,0.55,0.95)";
+      vcCard.style.transform="rotateY(0deg)";
+      vcFlipped=false;
+    }
+  });
+}
+
+/* ── Sticky back to top ── */
+const backTop=document.getElementById("backTopBtn");
+backTop&&backTop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+
+/* ── Show/hide back to top ── */
+window.addEventListener("scroll",()=>{
+  if(backTop) backTop.style.opacity=window.scrollY>400?"1":"0";
+},{passive:true});
+if(backTop) backTop.style.opacity="0";
+if(backTop) backTop.style.transition="opacity 0.3s";
+
+})();
+</script>
+
+</Layout>
